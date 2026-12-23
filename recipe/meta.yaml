@@ -1,5 +1,5 @@
 {% set name = "tiffslide" %}
-{% set version = "4.0.0" %}
+{% set version = "4.0.1" %}
 {% set python_min = "3.12" %}
 
 
@@ -8,8 +8,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 8e056c1784b591249f15fed1a68edf69f641602817a5e9763d4aa97c1457e891
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: d50c26121f6c9143a0f362ad5be87e997e8760a430b1854470c47896c0e7b0d6
 
 build:
   noarch: python
